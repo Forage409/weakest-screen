@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bikeslip</title>
+<!-- Example page. Bikeslip is made up. This is the "before" version, written on purpose to look like a typical generated page. -->
+<style>
+@font-face{font-family:Inter;src:url(inter.woff2);font-weight:100 900}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:#0f172a;background:#fff;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{max-width:1152px;margin:0 auto;padding:0 24px}
+nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px}.logo i{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,#6366f1,#a855f7);color:#fff;display:grid;place-items:center;font-style:normal;font-size:17px}
+nav div:nth-child(2){display:flex;gap:32px;font-size:15px;color:#475569}
+.btn{display:inline-block;padding:14px 28px;border-radius:999px;font-weight:600;font-size:16px;background:linear-gradient(90deg,#6366f1,#a855f7);color:#fff;box-shadow:0 10px 30px rgba(139,92,246,.35)}.btn.s{padding:10px 20px;font-size:14px}.btn.o{background:#fff;color:#334155;border:1px solid #e2e8f0;box-shadow:none}
+.hero{background:radial-gradient(circle at 20% 20%,rgba(168,85,247,.18),transparent 45%),radial-gradient(circle at 80% 30%,rgba(99,102,241,.2),transparent 45%),linear-gradient(180deg,#f5f3ff,#fff);text-align:center;padding-bottom:110px}
+.pill{display:inline-block;margin:72px 0 24px;padding:7px 16px;border-radius:999px;background:#ede9fe;color:#6d28d9;font-size:14px;font-weight:600}
+h1{font-size:68px;line-height:1.08;letter-spacing:-.03em;font-weight:800;max-width:880px;margin:0 auto}h1 span{background:linear-gradient(90deg,#6366f1,#ec4899);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:20px;color:#64748b;max-width:640px;margin:24px auto 36px}.cta{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:80px}.stats b{display:block;font-size:38px;background:linear-gradient(90deg,#6366f1,#a855f7);-webkit-background-clip:text;background-clip:text;color:transparent}.stats span{color:#64748b;font-size:15px}
+section{padding:100px 0}.eb{color:#7c3aed;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;text-align:center}
+h2{font-size:42px;letter-spacing:-.02em;font-weight:800;text-align:center;line-height:1.15;margin:12px auto 16px;max-width:720px}.sub{text-align:center;color:#64748b;font-size:18px;max-width:600px;margin:0 auto 56px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.card{background:#fff;border:1px solid #eef0f5;border-radius:24px;padding:32px;box-shadow:0 4px 24px rgba(15,23,42,.05)}
+.ic{width:52px;height:52px;border-radius:16px;background:linear-gradient(135deg,#ede9fe,#fae8ff);display:grid;place-items:center;font-size:24px;margin-bottom:20px}.card h3{font-size:20px;margin-bottom:8px}.card p{color:#64748b;font-size:16px}
+.tint{background:#faf5ff}.who{display:flex;gap:12px;align-items:center;margin-top:20px}.who i{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,#a5b4fc,#f0abfc);font-style:normal;display:grid;place-items:center;font-weight:700;color:#fff}.who b{display:block;font-size:15px;line-height:1.3}.who span{font-size:14px;color:#64748b}
+.price{font-size:46px;font-weight:800;margin:8px 0 20px}.price small{font-size:16px;color:#64748b;font-weight:500}.card ul{list-style:none;padding:0;margin:0 0 28px;color:#475569}.card li{padding:6px 0}.card li:before{content:"✓";color:#8b5cf6;font-weight:700;margin-right:10px}.pop{border:2px solid #8b5cf6;position:relative}.pop em{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:linear-gradient(90deg,#6366f1,#a855f7);color:#fff;border-radius:999px;font-style:normal;font-size:13px;font-weight:600;padding:4px 14px}.card .btn{display:block;text-align:center}
+.end{background:linear-gradient(120deg,#6366f1,#a855f7 60%,#ec4899);border-radius:32px;color:#fff;text-align:center;padding:80px 24px}.end p{opacity:.9;font-size:18px;margin-bottom:32px}.end .btn{background:#fff;color:#6d28d9}
+footer{padding:36px 0;color:#94a3b8;font-size:14px;text-align:center}
+@media(max-width:800px){nav div:nth-child(2){display:none}h1{font-size:42px}.stats{grid-template-columns:1fr 1fr}.g3{grid-template-columns:1fr}h2{font-size:32px}section{padding:72px 0}.hero p{font-size:18px}}
+</style></head><body>
+<header class="hero"><div class="wrap"><nav><div class="logo"><i>B</i>Bikeslip</div><div><a href="#features">Features</a><a href="#reviews">Testimonials</a><a href="#pricing">Pricing</a></div><a class="btn s" href="#pricing">Get Started</a></nav>
+<span class="pill">✨ Introducing Bikeslip 2.0</span>
+<h1>Streamline Your Bike Shop <span>Like Never Before</span></h1>
+<p>The all-in-one platform that empowers modern bike shops to manage repairs, delight customers and scale with confidence.</p>
+<div class="cta"><a class="btn" href="#pricing">Start Free Trial →</a><a class="btn o" href="#features">Watch Demo</a></div>
+<div class="stats"><div><b>10,000+</b><span>Bike shops</span></div><div><b>99.9%</b><span>Uptime</span></div><div><b>5x</b><span>Faster repairs</span></div><div><b>4.9/5</b><span>Average rating</span></div></div></div></header>
+<main>
+<section id="features"><div class="wrap"><div class="eb">Features</div><h2>Everything You Need to Run Your Workshop</h2><p class="sub">Powerful tools designed to save time and grow your business.</p>
+<div class="g3"><div class="card"><div class="ic">📅</div><h3>Online Booking</h3><p>Customers book a repair online, pick a day and tell you what's wrong with the bike.</p></div><div class="card"><div class="ic">📝</div><h3>Digital Repair Slips</h3><p>Every bike gets a slip with the jobs, the parts and the price, on your phone or tablet.</p></div><div class="card"><div class="ic">💬</div><h3>Automatic Texts</h3><p>Mark a bike as ready and the customer gets a text with the total and your opening hours.</p></div></div></div></section>
+<section class="tint" id="reviews"><div class="wrap"><div class="eb">Testimonials</div><h2>Loved by Bike Shops Everywhere</h2><p class="sub">Don't just take our word for it.</p>
+<div class="g3"><div class="card"><p>"Bikeslip completely transformed our workflow. We can't imagine life without it!"</p><div class="who"><i>S</i><div><b>Sarah J.</b><span>Shop Owner</span></div></div></div><div class="card"><p>"A total game-changer. Our customers love the text updates and so do we."</p><div class="who"><i>M</i><div><b>Michael T.</b><span>Head Mechanic</span></div></div></div><div class="card"><p>"Setup took minutes and we saw results on day one. Highly recommend!"</p><div class="who"><i>E</i><div><b>Emily R.</b><span>Store Manager</span></div></div></div></div></div></section>
+<section id="pricing"><div class="wrap"><div class="eb">Pricing</div><h2>Simple, Transparent Pricing</h2><p class="sub">30-day free trial. No credit card required.</p>
+<div class="g3"><div class="card"><h3>Solo</h3><p>For one mechanic</p><div class="price">£19<small>/month</small></div><ul><li>1 person</li><li>Online booking</li><li>Repair slips</li><li>100 texts a month</li></ul><a class="btn o" href="#start">Get Started</a></div><div class="card pop"><em>Most Popular</em><h3>Shop</h3><p>For a small workshop</p><div class="price">£39<small>/month</small></div><ul><li>Up to 5 people</li><li>Online booking</li><li>Repair slips</li><li>500 texts a month</li></ul><a class="btn" href="#start">Get Started</a></div><div class="card"><h3>Branches</h3><p>For more than one shop</p><div class="price">£79<small>/month</small></div><ul><li>No limit on people</li><li>Up to 4 shops</li><li>Repair slips</li><li>2,000 texts a month</li></ul><a class="btn o" href="#start">Get Started</a></div></div></div></section>
+<section id="start" style="padding-top:0"><div class="wrap"><div class="end"><h2>Ready to Transform Your Bike Shop?</h2><p>Join thousands of shops already using Bikeslip.</p><a class="btn" href="mailto:hello@bikeslip.example">Get Started Today →</a></div></div></section>
+</main><footer>© 2026 Bikeslip. All rights reserved.</footer></body></html>
