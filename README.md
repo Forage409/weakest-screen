@@ -2,6 +2,10 @@
 
 A free Claude Code skill for a web page that already exists. It looks at the page one screen at a time, tells you which screen lets the rest down and why, and fixes it.
 
+
+
+
+
 Pages made with AI often start well and turn into a template halfway down. Asking for "more polish" usually changes the first screen again. This skill makes Claude look at every screen on its own, on a desktop and on a phone, and start with the worst one.
 
 ![An example page before and after, at desktop width](images/compare-1440.jpg)
