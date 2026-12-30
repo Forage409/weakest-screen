@@ -5,6 +5,10 @@ A free Claude Code skill for a web page that already exists. It looks at the pag
 
 
 
+https://github.com/user-attachments/assets/0e82e71d-2d84-4971-a206-98073560cc2e
+
+
+
 
 Pages made with AI often start well and turn into a template halfway down. Asking for "more polish" usually changes the first screen again. This skill makes Claude look at every screen on its own, on a desktop and on a phone, and start with the worst one.
 
