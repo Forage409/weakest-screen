@@ -1,0 +1,19 @@
+{
+  "name": "weakest-screen",
+  "owner": {
+    "name": "Ripe Parts",
+    "url": "https://github.com/Forage409"
+  },
+  "metadata": {
+    "description": "A free design skill for web pages that already exist."
+  },
+  "plugins": [
+    {
+      "name": "weakest-screen",
+      "source": "./",
+      "description": "Photographs every screen of a web page you already have, on desktop and phone, says which one is the weakest and why, then rebuilds it.",
+      "version": "1.1.0",
+      "strict": false
+    }
+  ]
+}
